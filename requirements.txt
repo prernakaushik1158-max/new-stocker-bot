@@ -1,0 +1,10 @@
+discord.py>=2.3.0
+requests>=2.31.0
+aiofiles>=23.2.1
+colorama>=0.4.6
+urllib3>=2.0.0
+PySocks>=1.7.1
+readchar>=4.0.5
+git+https://github.com/ammaraskar/pyCraft.git
+mcproto
+beautifulsoup4
